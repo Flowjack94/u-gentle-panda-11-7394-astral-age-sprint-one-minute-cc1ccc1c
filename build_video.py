@@ -128,6 +128,8 @@ def main():
         dur = dur + SHOT - XFADE
     filt.append(
         "[%s]fade=t=in:st=0:d=0.8,fade=t=out:st=%.1f:d=0.8,"
+        "drawbox=x=0:y=h*0.30-40:w=iw:h=272:color=black@0.45:t=fill:"
+        "enable='between(t,0.5,6.5)',"
         "drawtext=fontfile=%s:text='ASTRAL AGE':fontsize=110:fontcolor=white:"
         "borderw=3:bordercolor=black:x=(w-text_w)/2:y=h*0.30:"
         "enable='between(t,0.5,6.5)',"
